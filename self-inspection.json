@@ -1,0 +1,13 @@
+{
+  "schema": {
+    "Category": "select",
+    "Completed Date": "date",
+    "Status": "select",
+    "Inspection Date": "date",
+    "Severity": "select",
+    "Corrective Action": "rich_text",
+    "Notes": "rich_text",
+    "Finding / Item": "title"
+  },
+  "rows": []
+}

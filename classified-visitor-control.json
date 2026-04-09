@@ -1,0 +1,16 @@
+{
+  "schema": {
+    "Status": "select",
+    "Company / Agency": "rich_text",
+    "Visit Start": "date",
+    "Notes": "rich_text",
+    "Clearance Level": "select",
+    "Briefing Completed": "checkbox",
+    "Visit Purpose": "rich_text",
+    "Visit End": "date",
+    "Program / Contract": "rich_text",
+    "Briefing Required": "checkbox",
+    "Visitor Name": "title"
+  },
+  "rows": []
+}

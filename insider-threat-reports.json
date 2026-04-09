@@ -1,0 +1,16 @@
+{
+  "schema": {
+    "Notes": "rich_text",
+    "Resolution": "rich_text",
+    "Type": "select",
+    "DCSA Notified": "checkbox",
+    "Status": "select",
+    "Reported By": "rich_text",
+    "Subject": "rich_text",
+    "Severity": "select",
+    "Date Reported": "date",
+    "DCSA Notified Date": "date",
+    "Case / Report #": "title"
+  },
+  "rows": []
+}

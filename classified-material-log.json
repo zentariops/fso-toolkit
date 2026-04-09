@@ -1,0 +1,14 @@
+{
+  "schema": {
+    "Handled By": "rich_text",
+    "Classification": "select",
+    "Notes": "rich_text",
+    "Action": "select",
+    "Date": "date",
+    "NISP Number": "rich_text",
+    "Witness": "rich_text",
+    "Storage Location": "rich_text",
+    "Item / Document": "title"
+  },
+  "rows": []
+}

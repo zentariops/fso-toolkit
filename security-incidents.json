@@ -1,0 +1,14 @@
+{
+  "schema": {
+    "Status": "select",
+    "Severity": "select",
+    "Corrective Action": "rich_text",
+    "Notes": "rich_text",
+    "Date Discovered": "date",
+    "Type": "select",
+    "Reported To": "rich_text",
+    "DCSA Reportable": "checkbox",
+    "Incident Description": "title"
+  },
+  "rows": []
+}

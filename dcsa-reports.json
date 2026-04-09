@@ -1,0 +1,14 @@
+{
+  "schema": {
+    "Date Submitted": "date",
+    "Report Category": "select",
+    "Notes": "rich_text",
+    "Due Date": "date",
+    "Status": "select",
+    "Tracking #": "rich_text",
+    "DCSA ISR": "rich_text",
+    "Submitted By": "rich_text",
+    "Report Type": "title"
+  },
+  "rows": []
+}

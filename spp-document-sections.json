@@ -1,0 +1,11 @@
+{
+  "schema": {
+    "Last Updated": "date",
+    "Reviewed By": "rich_text",
+    "Status": "select",
+    "Section #": "number",
+    "Notes": "rich_text",
+    "Section Title": "title"
+  },
+  "rows": []
+}

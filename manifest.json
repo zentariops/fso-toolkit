@@ -1,0 +1,210 @@
+{
+  "exported_at": "2026-04-09T18:05:56.078970",
+  "product": "FSO Toolkit \u2014 Notion Database Template (Clean)",
+  "version": "1.0",
+  "databases": {
+    "FSO Training Tracker": {
+      "id": "33d640db-eada-81bb-9e58-f06580d93ea6",
+      "url": "notion.so/33d640db-eada-81bb-9e58-f06580d93ea6",
+      "schema": {
+        "Notes": "rich_text",
+        "Employee": "rich_text",
+        "Status": "select",
+        "Course Code": "rich_text",
+        "Date Completed": "date",
+        "Expires": "date",
+        "Certificate #": "rich_text",
+        "Priority": "select",
+        "Course / Certificate": "title"
+      },
+      "row_count": 0,
+      "file": "fso-training-tracker.json"
+    },
+    "Employee Clearance Records": {
+      "id": "33d640db-eada-8164-b9ff-c47ba826cc57",
+      "url": "notion.so/33d640db-eada-8164-b9ff-c47ba826cc57",
+      "schema": {
+        "Date Granted": "date",
+        "Investigation Type": "rich_text",
+        "Annual Refresher Due": "date",
+        "Expires": "date",
+        "Position": "rich_text",
+        "SF-86 #": "rich_text",
+        "Notes": "rich_text",
+        "Initial Training Date": "date",
+        "Clearance Level": "select",
+        "Status": "select",
+        "Employee Name": "title"
+      },
+      "row_count": 0,
+      "file": "employee-clearance-records.json"
+    },
+    "Classified Material Log": {
+      "id": "33d640db-eada-81f6-b8b3-e788b6cabd35",
+      "url": "notion.so/33d640db-eada-81f6-b8b3-e788b6cabd35",
+      "schema": {
+        "Handled By": "rich_text",
+        "Classification": "select",
+        "Notes": "rich_text",
+        "Action": "select",
+        "Date": "date",
+        "NISP Number": "rich_text",
+        "Witness": "rich_text",
+        "Storage Location": "rich_text",
+        "Item / Document": "title"
+      },
+      "row_count": 0,
+      "file": "classified-material-log.json"
+    },
+    "Classified Visitor Control": {
+      "id": "33d640db-eada-81f7-9fa2-c69586630bde",
+      "url": "notion.so/33d640db-eada-81f7-9fa2-c69586630bde",
+      "schema": {
+        "Status": "select",
+        "Company / Agency": "rich_text",
+        "Visit Start": "date",
+        "Notes": "rich_text",
+        "Clearance Level": "select",
+        "Briefing Completed": "checkbox",
+        "Visit Purpose": "rich_text",
+        "Visit End": "date",
+        "Program / Contract": "rich_text",
+        "Briefing Required": "checkbox",
+        "Visitor Name": "title"
+      },
+      "row_count": 0,
+      "file": "classified-visitor-control.json"
+    },
+    "Insider Threat Reports": {
+      "id": "33d640db-eada-81fe-8ca3-fb57c8fddf16",
+      "url": "notion.so/33d640db-eada-81fe-8ca3-fb57c8fddf16",
+      "schema": {
+        "Notes": "rich_text",
+        "Resolution": "rich_text",
+        "Type": "select",
+        "DCSA Notified": "checkbox",
+        "Status": "select",
+        "Reported By": "rich_text",
+        "Subject": "rich_text",
+        "Severity": "select",
+        "Date Reported": "date",
+        "DCSA Notified Date": "date",
+        "Case / Report #": "title"
+      },
+      "row_count": 0,
+      "file": "insider-threat-reports.json"
+    },
+    "Security Incidents": {
+      "id": "33d640db-eada-81fc-aea0-dbde882e58c7",
+      "url": "notion.so/33d640db-eada-81fc-aea0-dbde882e58c7",
+      "schema": {
+        "Status": "select",
+        "Severity": "select",
+        "Corrective Action": "rich_text",
+        "Notes": "rich_text",
+        "Date Discovered": "date",
+        "Type": "select",
+        "Reported To": "rich_text",
+        "DCSA Reportable": "checkbox",
+        "Incident Description": "title"
+      },
+      "row_count": 0,
+      "file": "security-incidents.json"
+    },
+    "DCSA Reports": {
+      "id": "33d640db-eada-81ae-bf59-d547ca224fdf",
+      "url": "notion.so/33d640db-eada-81ae-bf59-d547ca224fdf",
+      "schema": {
+        "Date Submitted": "date",
+        "Report Category": "select",
+        "Notes": "rich_text",
+        "Due Date": "date",
+        "Status": "select",
+        "Tracking #": "rich_text",
+        "DCSA ISR": "rich_text",
+        "Submitted By": "rich_text",
+        "Report Type": "title"
+      },
+      "row_count": 0,
+      "file": "dcsa-reports.json"
+    },
+    "SPP Document Sections": {
+      "id": "33d640db-eada-81ff-a8ac-f9c9aca2f186",
+      "url": "notion.so/33d640db-eada-81ff-a8ac-f9c9aca2f186",
+      "schema": {
+        "Last Updated": "date",
+        "Reviewed By": "rich_text",
+        "Status": "select",
+        "Section #": "number",
+        "Notes": "rich_text",
+        "Section Title": "title"
+      },
+      "row_count": 0,
+      "file": "spp-document-sections.json"
+    },
+    "Self-Inspection": {
+      "id": "33d640db-eada-81bc-a44f-d13a1c2c2973",
+      "url": "notion.so/33d640db-eada-81bc-a44f-d13a1c2c2973",
+      "schema": {
+        "Category": "select",
+        "Completed Date": "date",
+        "Status": "select",
+        "Inspection Date": "date",
+        "Severity": "select",
+        "Corrective Action": "rich_text",
+        "Notes": "rich_text",
+        "Finding / Item": "title"
+      },
+      "row_count": 0,
+      "file": "self-inspection.json"
+    },
+    "DCSA Liaison": {
+      "id": "33d640db-eada-8132-a89d-e1812aa1ddf7",
+      "url": "notion.so/33d640db-eada-8132-a89d-e1812aa1ddf7",
+      "schema": {
+        "Type": "select",
+        "Notes": "rich_text",
+        "Date": "date",
+        "Outcome": "rich_text",
+        "Status": "select",
+        "ISR Name": "rich_text",
+        "Event / Communication": "title"
+      },
+      "row_count": 0,
+      "file": "dcsa-liaison.json"
+    },
+    "Physical Security": {
+      "id": "33d640db-eada-813b-89f6-eba58d6416cb",
+      "url": "notion.so/33d640db-eada-813b-89f6-eba58d6416cb",
+      "schema": {
+        "Status": "select",
+        "Last Inspected": "date",
+        "Corrective Action": "rich_text",
+        "Finding": "rich_text",
+        "Notes": "rich_text",
+        "Inspector": "rich_text",
+        "Type": "select",
+        "Next Inspection Due": "date",
+        "Item / Area": "title"
+      },
+      "row_count": 0,
+      "file": "physical-security.json"
+    },
+    "KMP & Facility Info": {
+      "id": "33d640db-eada-8193-902e-fb5993814327",
+      "url": "notion.so/33d640db-eada-8193-902e-fb5993814327",
+      "schema": {
+        "Status": "select",
+        "Type": "select",
+        "Role / Description": "rich_text",
+        "Date Updated": "date",
+        "Notes": "rich_text",
+        "Clearance Level": "rich_text",
+        "Name / Item": "title"
+      },
+      "row_count": 0,
+      "file": "kmp-and-facility-info.json"
+    }
+  },
+  "notes": "No sample data. Import schema files into Notion to create fresh databases."
+}

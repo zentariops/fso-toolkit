@@ -1,0 +1,14 @@
+{
+  "schema": {
+    "Status": "select",
+    "Last Inspected": "date",
+    "Corrective Action": "rich_text",
+    "Finding": "rich_text",
+    "Notes": "rich_text",
+    "Inspector": "rich_text",
+    "Type": "select",
+    "Next Inspection Due": "date",
+    "Item / Area": "title"
+  },
+  "rows": []
+}

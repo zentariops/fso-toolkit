@@ -1,0 +1,12 @@
+{
+  "schema": {
+    "Type": "select",
+    "Notes": "rich_text",
+    "Date": "date",
+    "Outcome": "rich_text",
+    "Status": "select",
+    "ISR Name": "rich_text",
+    "Event / Communication": "title"
+  },
+  "rows": []
+}

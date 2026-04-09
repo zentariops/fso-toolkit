@@ -1,0 +1,16 @@
+{
+  "schema": {
+    "Date Granted": "date",
+    "Investigation Type": "rich_text",
+    "Annual Refresher Due": "date",
+    "Expires": "date",
+    "Position": "rich_text",
+    "SF-86 #": "rich_text",
+    "Notes": "rich_text",
+    "Initial Training Date": "date",
+    "Clearance Level": "select",
+    "Status": "select",
+    "Employee Name": "title"
+  },
+  "rows": []
+}

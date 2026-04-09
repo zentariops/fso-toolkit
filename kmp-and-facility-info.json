@@ -1,0 +1,12 @@
+{
+  "schema": {
+    "Status": "select",
+    "Type": "select",
+    "Role / Description": "rich_text",
+    "Date Updated": "date",
+    "Notes": "rich_text",
+    "Clearance Level": "rich_text",
+    "Name / Item": "title"
+  },
+  "rows": []
+}

@@ -1,0 +1,14 @@
+{
+  "schema": {
+    "Notes": "rich_text",
+    "Employee": "rich_text",
+    "Status": "select",
+    "Course Code": "rich_text",
+    "Date Completed": "date",
+    "Expires": "date",
+    "Certificate #": "rich_text",
+    "Priority": "select",
+    "Course / Certificate": "title"
+  },
+  "rows": []
+}
